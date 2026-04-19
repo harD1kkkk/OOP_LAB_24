@@ -1,0 +1,10 @@
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\bin\Debug\Lab_24.exe.config
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\bin\Debug\Lab_24.exe
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\bin\Debug\Lab_24.pdb
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.csproj.AssemblyReference.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.Form1.resources
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.Properties.Resources.resources
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.csproj.GenerateResource.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.csproj.CoreCompileInputs.cache
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.exe
+E:\VS\C#\ФФМЕІТ\ООП\Lab_24\Lab_24\obj\Debug\Lab_24.pdb
